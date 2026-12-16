@@ -48,7 +48,7 @@ class DAO:
         cursor.close()
         conn.close()
         return result
-
+# 12344567
 
     # Query "semplice": tutte le righe di interazione così come sono nel database
     @staticmethod
